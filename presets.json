@@ -1,0 +1,357 @@
+{
+  "presets": [
+    {
+      "name": "Makam: Off",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Off"
+      }
+    },
+    {
+      "name": "Makam: Rast",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Rast (G)"
+      }
+    },
+    {
+      "name": "Makam: Ussak",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Ussak (A)"
+      }
+    },
+    {
+      "name": "Makam: Huseyni",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Huseyni (A)"
+      }
+    },
+    {
+      "name": "Makam: Hicaz",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Hicaz (A)"
+      }
+    },
+    {
+      "name": "Makam: Segah",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Segah (B)"
+      }
+    },
+    {
+      "name": "Makam: Saba",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Saba (A)"
+      }
+    },
+    {
+      "name": "Makam: Nihavend",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Nihavend (G)"
+      }
+    },
+    {
+      "name": "Makam: Kurdi",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Kurdi (A)"
+      }
+    },
+    {
+      "name": "Makam: Huzzam",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Huzzam (B)"
+      }
+    },
+    {
+      "name": "Makam: Cargah",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Cargah (C)"
+      }
+    },
+    {
+      "name": "Makam: Buselik",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Buselik (A)"
+      }
+    },
+    {
+      "name": "Makam: Karcigar",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Karcigar (A)"
+      }
+    },
+    {
+      "name": "Makam: Nikriz",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Nikriz (G)"
+      }
+    },
+    {
+      "name": "Makam: Hicazkar",
+      "values": {
+        "ab": 0,
+        "b": 0,
+        "bb": 0,
+        "c": 0,
+        "db": 0,
+        "e": 0,
+        "eb": 0,
+        "f": 0,
+        "g": 0,
+        "gb": 0,
+        "pitch": 0,
+        "d": 0,
+        "makam": "Hicazkar (D)"
+      }
+    },
+    {
+      "name": "Sound: Dry",
+      "values": {
+        "trem_rate": 0,
+        "trem_depth": 0.55,
+        "rev_mix": 0,
+        "rev_size": 0.5,
+        "body": 0,
+        "bright": 0
+      }
+    },
+    {
+      "name": "Sound: Room",
+      "values": {
+        "trem_rate": 0,
+        "rev_mix": 0.28,
+        "rev_size": 0.45,
+        "body": 1.5,
+        "bright": 1.0
+      }
+    },
+    {
+      "name": "Sound: Hall",
+      "values": {
+        "trem_rate": 0,
+        "rev_mix": 0.45,
+        "rev_size": 0.8,
+        "body": 2.0,
+        "bright": 1.5
+      }
+    },
+    {
+      "name": "Sound: Warm",
+      "values": {
+        "trem_rate": 0,
+        "rev_mix": 0.15,
+        "rev_size": 0.35,
+        "body": 3.0,
+        "bright": -2.0
+      }
+    },
+    {
+      "name": "Sound: Bright",
+      "values": {
+        "trem_rate": 0,
+        "rev_mix": 0,
+        "body": -1.0,
+        "bright": 4.0
+      }
+    },
+    {
+      "name": "Sound: Tremolo",
+      "values": {
+        "trem_rate": 8.0,
+        "trem_depth": 0.55,
+        "rev_mix": 0.12,
+        "rev_size": 0.4,
+        "body": 0,
+        "bright": 0
+      }
+    },
+    {
+      "name": "Sound: Fast Trem",
+      "values": {
+        "trem_rate": 11.5,
+        "trem_depth": 0.65,
+        "rev_mix": 0.15,
+        "rev_size": 0.45,
+        "body": 0,
+        "bright": 0
+      }
+    },
+    {
+      "name": "Sound: Slow Trem",
+      "values": {
+        "trem_rate": 5.0,
+        "trem_depth": 0.5,
+        "rev_mix": 0.2,
+        "rev_size": 0.5,
+        "body": 1.0,
+        "bright": 0.5
+      }
+    }
+  ]
+}

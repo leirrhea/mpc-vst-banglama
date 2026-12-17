@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="110" viewBox="0 0 270 110">
+  <!-- Baglama+ Instruments-browser tile (270x110): own artwork matching the MPC panel skin -->
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="46%" r="80%">
+      <stop offset="0" stop-color="#ffd15c"/>
+      <stop offset="0.2" stop-color="#ff9d1c"/>
+      <stop offset="0.5" stop-color="#f07005"/>
+      <stop offset="0.76" stop-color="#cc5402"/>
+      <stop offset="1" stop-color="#7a2c04"/>
+    </radialGradient>
+    <linearGradient id="logo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22348f"/>
+      <stop offset="0.55" stop-color="#0c1350"/>
+      <stop offset="1" stop-color="#06092c"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22348f"/>
+      <stop offset="1" stop-color="#070a30"/>
+    </linearGradient>
+    <linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a0600" stop-opacity="0.30"/>
+      <stop offset="0.18" stop-color="#1a0600" stop-opacity="0"/>
+      <stop offset="0.82" stop-color="#1a0600" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1a0600" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="110" fill="url(#sun)"/>
+  <g fill="none" stroke="#6e2600" stroke-opacity="0.14">
+    <ellipse cx="135" cy="52" rx="34" ry="30" stroke-width="7"/>
+    <ellipse cx="135" cy="52" rx="62" ry="55" stroke-width="4"/>
+    <ellipse cx="135" cy="52" rx="94" ry="84" stroke-width="9"/>
+    <ellipse cx="135" cy="52" rx="128" ry="114" stroke-width="5"/>
+  </g>
+  <g fill="none" stroke="#ffd27a" stroke-opacity="0.10">
+    <ellipse cx="135" cy="52" rx="47" ry="41" stroke-width="2.5"/>
+    <ellipse cx="135" cy="52" rx="112" ry="100" stroke-width="3"/>
+  </g>
+  <rect width="270" height="110" fill="url(#vshade)"/>
+  <!-- note row, a hint at the quarter-tone tuning switches -->
+  <g font-family="Titillium Web, Arial, sans-serif" font-weight="700" font-size="11" fill="#fff3d6" letter-spacing="1.5" opacity="0.92">
+    <text x="14" y="22">C  Db  D  Eb  E  F  Gb  G  Ab  A  Bb  B</text>
+  </g>
+  <text x="133" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold"
+        font-style="italic" font-size="42" letter-spacing="-0.5" fill="#000" opacity="0.35"
+        transform="translate(1.5,2)">BAGLAMA+</text>
+  <text x="133" y="84" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="bold"
+        font-style="italic" font-size="42" letter-spacing="-0.5" fill="url(#logo)">BAGLAMA+</text>
+  <rect x="0" y="99" width="270" height="5" fill="url(#bar)"/>
+  <rect x="1.5" y="1.5" width="267" height="107" rx="5" fill="none" stroke="#240a00" stroke-width="3"/>
+</svg>
