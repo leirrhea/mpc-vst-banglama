@@ -104,6 +104,29 @@ def trim_popup_bank_bounds(skin):
         print('post_skin: bottom-row Q-Link bounds adjusted ->', tui_path)
 
 
+
+def drop_default_xpl(skin):
+    """When vst.json has "presets", the wrapper's VST programs fill MPC's PRESET menu. The browser tile
+    ships Presets/0000-Default.xpl (written by gen_vst.py for the tile's tap page); observed on an MPC
+    One+ (MPC OS 3.11.0.12, 2026-12-17): with that .xpl present the PRESET menu listed only it ("Default")
+    and the 23 programs disappeared. Keep the tile artwork, but drop the .xpl so the programs show."""
+    cfg_path = os.path.join(HERE, 'vst.json')
+    if not os.path.isfile(cfg_path):
+        return
+    cfg = json.load(open(cfg_path, encoding='utf-8'))
+    if not cfg.get('presets'):
+        return
+    root = os.path.dirname(skin.rstrip('/\\')) if os.path.basename(skin.rstrip('/\\')) == 'Plugin Skins' else skin
+    d = os.path.join(root, 'Presets')
+    xpl = os.path.join(d, '0000-Default.xpl')
+    if os.path.isfile(xpl):
+        os.remove(xpl)
+        print('post_skin: removed', xpl, '(wrapper presets fill the PRESET menu)')
+    if os.path.isdir(d) and not os.listdir(d):
+        os.rmdir(d)
+        print('post_skin: removed empty', d)
+
+
 def main():
     skin = sys.argv[1] if len(sys.argv) > 1 else SKIN
     for fn in ('Q-Links.json', 'Q-Links - 8by1.json'):
@@ -133,6 +156,7 @@ def main():
         else:
             continue
     trim_popup_bank_bounds(skin)
+    drop_default_xpl(skin)
     # Track Edit button icon (64x64): not handled by gen_vst.py's tile option, copied here
     te = os.path.join(HERE, 'art', 'trackedit.png')
     if os.path.isfile(te):

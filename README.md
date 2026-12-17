@@ -23,9 +23,11 @@ HTML skin for the MPC touchscreen.
 - Six raw 29 kHz SoundFont samples played through an 8-tap Hann-windowed-sinc
   interpolator with the fitted 0.9812 output trim, a real ADSR envelope,
   continuous-phase tremolo, Freeverb-style stereo reverb, Body/Bright shelves.
-- 23 presets (`Makam: ...` and `Sound: ...`) in the MPC PRESET menu; one
-  `BAGLAMA+` skin tab with the original-style LED switches, blue faders,
-  Makam popup and chrome knobs.
+- 23 presets in the MPC PRESET menu: 15 `Makam: ...` presets select a makam (and switch the
+  12 note-flat buttons Off), and 8 `Sound: ...` presets change every Q-Link except **Makam**
+  (Volume, PB Range, ADSR, Reverb, Size, Body, Bright, Tremolo Rate/Depth) while leaving the
+  selected makam and the note-flat switches untouched. One `BAGLAMA+` skin tab with the
+  original-style LED switches, blue faders, Makam popup and chrome knobs.
 
 ## Screenshots (MPC One+)
 
@@ -47,8 +49,12 @@ degrees in 53-TET and cents offsets from 12-TET:
 MPC OS 3.10.1+: copy the `OpenMPC - VST - Baglama+` folder from the release
 package into `<drive>/VST2 Plugins/` on the MPC and restart. The folder holds
 `plugin.json`, `baglama.so` (Gen1 armv7), `baglama64.so` (Gen2 aarch64),
-`version.xml`, `Plugin Skins/` and `Presets/`. On older firmware copy the folder
+`version.xml` and `Plugin Skins/`. On older firmware copy the folder
 into `Synths/` (zip install script does this).
+
+MPC loads the plugin binary when it starts: after copying or updating the folder, **restart the MPC**
+so the 23 `Makam: ...` / `Sound: ...` programs appear in the PRESET menu (until then a stale mapped
+library can leave it showing only a generic `Default`).
 
 **Verified on MPC One+ (Gen1, armv7) only.** The Gen2 (aarch64) build for
 MPC Live III / XL / One+ Gen2 / Key 37 Gen2 is cross-compiled and ELF-checked

@@ -273,84 +273,137 @@
     {
       "name": "Sound: Dry",
       "values": {
-        "trem_rate": 0,
-        "trem_depth": 0.55,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0,
         "rev_size": 0.5,
         "body": 0,
-        "bright": 0
+        "bright": 0,
+        "trem_rate": 0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Room",
       "values": {
-        "trem_rate": 0,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.28,
         "rev_size": 0.45,
         "body": 1.5,
-        "bright": 1.0
+        "bright": 1.0,
+        "trem_rate": 0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Hall",
       "values": {
-        "trem_rate": 0,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.45,
         "rev_size": 0.8,
         "body": 2.0,
-        "bright": 1.5
+        "bright": 1.5,
+        "trem_rate": 0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Warm",
       "values": {
-        "trem_rate": 0,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.15,
         "rev_size": 0.35,
         "body": 3.0,
-        "bright": -2.0
+        "bright": -2.0,
+        "trem_rate": 0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Bright",
       "values": {
-        "trem_rate": 0,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0,
+        "rev_size": 0.5,
         "body": -1.0,
-        "bright": 4.0
+        "bright": 4.0,
+        "trem_rate": 0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Tremolo",
       "values": {
-        "trem_rate": 8.0,
-        "trem_depth": 0.55,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.12,
         "rev_size": 0.4,
         "body": 0,
-        "bright": 0
+        "bright": 0,
+        "trem_rate": 8.0,
+        "trem_depth": 0.55
       }
     },
     {
       "name": "Sound: Fast Trem",
       "values": {
-        "trem_rate": 11.5,
-        "trem_depth": 0.65,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.15,
         "rev_size": 0.45,
         "body": 0,
-        "bright": 0
+        "bright": 0,
+        "trem_rate": 11.5,
+        "trem_depth": 0.65
       }
     },
     {
       "name": "Sound: Slow Trem",
       "values": {
-        "trem_rate": 5.0,
-        "trem_depth": 0.5,
+        "input2": 0.48,
+        "pb_range": 1,
+        "attack": -10,
+        "decay": 10,
+        "sustain": 3.15,
+        "release": 3.45,
         "rev_mix": 0.2,
         "rev_size": 0.5,
         "body": 1.0,
-        "bright": 0.5
+        "bright": 0.5,
+        "trem_rate": 5.0,
+        "trem_depth": 0.5
       }
     }
   ]
