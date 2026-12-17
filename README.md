@@ -7,8 +7,10 @@ HTML skin for the MPC touchscreen.
 
 > Original instrument, sound design, samples and concept: **Safwan Matni**
 > (`Baglama+`, Copyright (c) 2003). Ported and shared with his permission
-> (2026-12-17) ? free for people to make music with; keep the credit.
+> (2026-12-17) — free for people to make music with; keep the credit.
 > Unofficial; not affiliated with or endorsed by Akai Professional / inMusic.
+
+Current release: **1.0.0** (first public stable release, verified on MPC One+ Gen1).
 
 ## Features
 
@@ -26,8 +28,8 @@ HTML skin for the MPC touchscreen.
 - 8 `Sound: ...` presets in the MPC PRESET menu change every Q-Link except **Makam**
   (Volume, PB Range, ADSR, Reverb, Size, Body, Bright, Tremolo Rate/Depth) while leaving the
   selected makam and the 12 note-flat switches untouched (select the makam with the Makam
-  Q-Link/popup). One `BAGLAMA+` skin tab with the original-style LED switches, blue faders,
-  Makam popup and chrome knobs.
+  Q-Link/popup; there are no separate Makam presets). One `BAGLAMA+` skin tab with the
+  original-style LED switches, blue faders, Makam popup and chrome knobs.
 
 ## Screenshots (MPC One+)
 
@@ -49,8 +51,9 @@ degrees in 53-TET and cents offsets from 12-TET:
 MPC OS 3.10.1+: copy the `OpenMPC - VST - Baglama+` folder from the release
 package into `<drive>/VST2 Plugins/` on the MPC and restart. The folder holds
 `plugin.json`, `baglama.so` (Gen1 armv7), `baglama64.so` (Gen2 aarch64),
-`version.xml` and `Plugin Skins/`. On older firmware copy the folder
-into `Synths/` (zip install script does this).
+`version.xml`, `Plugin Skins/`, `LICENSE` and `CREDITS.md` (the release zip also
+adds `plugin-meta.xml` and `mpc-plugin.json` for the installer/catalog). On older
+firmware copy the folder into `Synths/` (zip install script does this).
 
 MPC loads the plugin binary when it starts: after copying or updating the folder, **restart the MPC**
 so the 8 `Sound: ...` programs appear in the PRESET menu (until then a stale mapped
@@ -71,7 +74,7 @@ but untested on Gen2 hardware.
   affected track in existing projects (remove it and add a fresh Baglama+ instance), or
   recreate/re-save the project, then check the Q-Links in **Screen** mode. Fresh
   projects pick up the new `Q-Links.json` immediately.
-- Current layout (since 1.4.6): Bank 1 = Volume, PB Range, -, -; Bank 2 = Attack,
+- Current Q-Link layout: Bank 1 = Volume, PB Range, -, -; Bank 2 = Attack,
   Decay, Sustain, Release; Bank 3 = Makam, Reverb, Rev Size, -; Bank 4 = Body, Bright,
   Tremolo, Trem Depth. See `docs/REVERSE_ENGINEERING.md` in the build repo for history.
 

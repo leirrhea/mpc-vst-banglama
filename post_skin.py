@@ -109,7 +109,7 @@ def drop_default_xpl(skin):
     """When vst.json has "presets", the wrapper's VST programs fill MPC's PRESET menu. The browser tile
     ships Presets/0000-Default.xpl (written by gen_vst.py for the tile's tap page); observed on an MPC
     One+ (MPC OS 3.11.0.12, 2026-12-17): with that .xpl present the PRESET menu listed only it ("Default")
-    and the 23 programs disappeared. Keep the tile artwork, but drop the .xpl so the programs show."""
+    and the wrapper programs disappeared. Keep the tile artwork, but drop the .xpl so the programs show."""
     cfg_path = os.path.join(HERE, 'vst.json')
     if not os.path.isfile(cfg_path):
         return
