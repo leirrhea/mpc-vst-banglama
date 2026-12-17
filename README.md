@@ -50,6 +50,10 @@ package into `<drive>/VST2 Plugins/` on the MPC and restart. The folder holds
 `version.xml`, `Plugin Skins/` and `Presets/`. On older firmware copy the folder
 into `Synths/` (zip install script does this).
 
+**Verified on MPC One+ (Gen1, armv7) only.** The Gen2 (aarch64) build for
+MPC Live III / XL / One+ Gen2 / Key 37 Gen2 is cross-compiled and ELF-checked
+but untested on Gen2 hardware.
+
 ## Updating and Q-Link changes
 
 - To update a plugin on a device, install the new zip (or replace the plugin folder)
