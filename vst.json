@@ -2,7 +2,7 @@
   "name": "Baglama+",
   "vendor": "OpenMPC",
   "uid": "Bgms",
-  "version": 1510,
+  "version": 1000,
   "so": "baglama.so",
   "targets": [
     "armv7",
