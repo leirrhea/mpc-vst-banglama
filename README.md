@@ -27,6 +27,21 @@ HTML skin for the MPC touchscreen.
   `BAGLAMA+` skin tab with the original-style LED switches, blue faders,
   Makam popup and chrome knobs.
 
+## Screenshots (MPC One+)
+
+Default page (12 note-flat switches, six faders, MAKAM popup and six effect knobs):
+
+![Baglama+ on the MPC - default page](docs/img/baglama-mpc-default.png)
+
+Makam selection popup (Off + 14 AEU 53-TET makams):
+
+![Baglama+ MAKAM popup](docs/img/baglama-mpc-makam-list.png)
+
+Hicaz (A) selected: the note-flat buttons are replaced by the scale panel with the seven
+degrees in 53-TET and cents offsets from 12-TET:
+
+![Baglama+ Hicaz (A)](docs/img/baglama-mpc-hicaz.png)
+
 ## Install (prebuilt)
 
 MPC OS 3.10.1+: copy the `OpenMPC - VST - Baglama+` folder from the release
