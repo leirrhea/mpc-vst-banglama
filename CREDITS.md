@@ -57,13 +57,25 @@ to Safwan Matni. Keep these credits with any copy or redistribution.
 - Used as a read-only reference for platform/hardware facts while documenting
   the port; no code is taken from it into this plugin.
 
-## Tools used for building (not distributed)
+## Reverse-engineering and build tools used (not distributed)
 
+- **Ghidra 12.2** - NSA's software reverse engineering suite
+  (https://github.com/NationalSecurityAgency/ghidra, Apache License 2.0), used
+  to analyse/disassemble the original 32-bit `Baglama+.dll` (with the **REA**
+  provider).
+- **REA / rea-agents 7.1.0** (https://github.com/morluto/rea, MIT License),
+  https://rea.tools - Reverse Engineering Assistant CLI/MCP used to drive
+  Ghidra analysis and decompilation of the original plugin for interoperability.
+- **Python 3**, **pefile** (MIT) and **capstone** (BSD-3-Clause) - binary
+  metadata/disassembly probes used while reverse engineering.
 - **Zig** (zig cc cross-compiler, MIT) for the armv7/aarch64 builds.
 - **Python 3**, **Pillow** (HPND) and **Playwright/Chromium** used by the
   upstream skin/preview tooling; not bundled in the plugin.
 - **Zlib/MIT-style licenses** of any upstream helper scripts remain those of
   their authors in open-mpc/mpc-vst-plugins.
+
+None of these tools are redistributed in this repository or in the plugin;
+they were used only for analysis, reverse engineering and building.
 
 ## Original VST2 interface
 
