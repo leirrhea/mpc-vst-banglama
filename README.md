@@ -50,6 +50,21 @@ package into `<drive>/VST2 Plugins/` on the MPC and restart. The folder holds
 `version.xml`, `Plugin Skins/` and `Presets/`. On older firmware copy the folder
 into `Synths/` (zip install script does this).
 
+## Updating and Q-Link changes
+
+- To update a plugin on a device, install the new zip (or replace the plugin folder)
+  and restart the MPC if requested.
+- **After replacing the plugin on a running device, remove and re-insert Baglama+ on
+  any track that uses it** so the host loads the new binary.
+- **If a release changes the Q-Link knob layout or assignments, existing projects keep
+  the old Q-Link map/state.** After updating, replace the Baglama+ plugin on every
+  affected track in existing projects (remove it and add a fresh Baglama+ instance), or
+  recreate/re-save the project, then check the Q-Links in **Screen** mode. Fresh
+  projects pick up the new `Q-Links.json` immediately.
+- Current layout (since 1.4.6): Bank 1 = Volume, PB Range, -, -; Bank 2 = Attack,
+  Decay, Sustain, Release; Bank 3 = Makam, Reverb, Rev Size, -; Bank 4 = Body, Bright,
+  Tremolo, Trem Depth. See `docs/REVERSE_ENGINEERING.md` in the build repo for history.
+
 ## Build from source
 
 The build/skin/release tooling lives in the OpenMPC build repo
