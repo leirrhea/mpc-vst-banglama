@@ -1,6 +1,16 @@
 MIT License
 
-Copyright (c) 2026 Leirrhea
+Copyright (c) 2026 Diogo Leiria (Leirrhea) - port, engine extensions, skin, docs
+Copyright (c) 2026 sd88me and OpenMPC contributors - shared tooling/wrapper
+  (https://github.com/open-mpc/mpc-vst-plugins, MIT)
+
+Third-party material keeps its own terms and is not relicensed by this file:
+- The original Baglama+ instrument, sound design, samples and concept are
+  Copyright (c) 2003 Safwan Matni, used and ported with his permission
+  (2026-12-17); see CREDITS.md. src/samples.h is derived from his SoundFont.
+- Portions from inmusic-software/mpc-plugin-builder-sdk (MIT, Akai Professional/
+  inMusic), inmusic-software/mpc-sdk (docs), and open-mpc/mpc-vst-plugins
+  (MIT) are credited in CREDITS.md.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

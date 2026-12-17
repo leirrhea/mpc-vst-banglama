@@ -1,0 +1,28 @@
+/* Baglama+ MPC skin CSS overrides for tools/html_art.py (dark-walnut/orange sunburst panel,
+ * green LED tuning switches, blue-capped vertical faders, chrome centre knobs). */
+
+:root {
+  --sheen: 0.14;
+}
+
+text { font-family: "Titillium Web", "DejaVu Sans", sans-serif; }
+
+/* --- toggles: green LED indicator in a steel bezel (the original's green-lit rocker switches) --- */
+.look-led-bezel { fill: #2a1608; stroke: #c98a3e; stroke-width: 2.2; }
+.look-led { fill: #123a12; stroke: #061a06; stroke-width: 1.5; }
+.on .look-led { fill: #6dff5a; stroke: #2f8f2a; stroke-width: 1.5;
+  filter: drop-shadow(0 0 7px rgba(109, 255, 90, 0.95)); }
+.look-led-glint { fill: #ffffff; opacity: 0.35; }
+
+/* --- right-hand vertical faders: bright blue caps with white centre line, dark slot, pale ticks --- */
+.look-slot { fill: #2a0f02; stroke: #1a0800; stroke-width: 2; }
+.look-tick { stroke: #ffe2a8; stroke-width: 1.6; opacity: 0.85; }
+.look-fader { fill: #1f5cff; stroke: #0a227a; stroke-width: 2.5; }
+.look-ridge { stroke: #eaf2ff; stroke-width: 3; opacity: 0.95; }
+
+/* --- centre knobs: chrome dome, gold pointer --- */
+.look-crim { stroke: #4a2408; stroke-width: 1.4; }
+.look-cline { stroke: #1b1206; stroke-width: 4.5; stroke-linecap: round; }
+
+/* generic slider fallback pieces (unused looks keep the defaults) */
+.slider-well { fill: #2a0f02; }

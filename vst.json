@@ -1,0 +1,28 @@
+{
+  "name": "Baglama+",
+  "vendor": "OpenMPC",
+  "uid": "Bgms",
+  "version": 1510,
+  "so": "baglama.so",
+  "targets": [
+    "armv7",
+    "aarch64"
+  ],
+  "params": "params.json",
+  "layout": "layout.conf",
+  "art": "html",
+  "tile": "art/tile.png",
+  "presets": "presets.json",
+  "build": {
+    "root": ".",
+    "sources": [
+      "src/engine.c"
+    ],
+    "cflags": [
+      "-Isrc"
+    ],
+    "libs": [
+      "-lm"
+    ]
+  }
+}
